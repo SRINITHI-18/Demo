@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Task Counter</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1>Quick Task Counter</h1>
+    <p class="status" id="status">0 remaining</p>
+
+    <form id="task-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Add a task..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="task-list"></ul>
+
+    <div class="footer">
+      <button type="button" class="secondary" id="clear-done">Clear Done</button>
+    </div>
+  </main>
+</body>
+</html>
